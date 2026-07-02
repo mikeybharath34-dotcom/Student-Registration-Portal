@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fantasy Student Registration</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Verdana, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#1b0033,#32004d,#001f3f,#003366);
+    background-size:400% 400%;
+    animation:bgMove 12s infinite alternate;
+    min-height:100vh;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:20px;
+    font-size:30px;
+    font-weight:bold;
+    letter-spacing:2px;
+    color:#00ffff;
+    text-shadow:0 0 10px cyan;
+}
+
+nav{
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#00ffff;
+}
+
+.container{
+    width:90%;
+    max-width:650px;
+    margin:30px auto;
+}
+
+.card{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 0 20px rgba(0,255,255,0.4);
+}
+
+.card h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#00ffff;
+}
+
+label{
+    display:block;
+    margin-top:12px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:none;
+    border-radius:8px;
+    outline:none;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    box-shadow:0 0 10px cyan;
+}
+
+.gender,
+.skills{
+    margin-top:8px;
+}
+
+.gender input,
+.skills input{
+    width:auto;
+}
+
+.buttons{
+    text-align:center;
+    margin-top:20px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    margin:5px;
+    color:white;
+}
+
+.submit{
+    background:#00b894;
+}
+
+.submit:hover{
+    background:#00cec9;
+}
+
+.reset{
+    background:#d63031;
+}
+
+.reset:hover{
+    background:#ff7675;
+}
+
+table{
+    width:90%;
+    margin:30px auto;
+    border-collapse:collapse;
+    background:rgba(255,255,255,0.15);
+    color:white;
+}
+
+table,th,td{
+    border:1px solid white;
+}
+
+th{
+    background:#00b894;
+}
+
+th,td{
+    padding:10px;
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+    color:#ddd;
+}
+
+@media(max-width:600px){
+
+.card{
+    padding:15px;
+}
+
+button{
+    width:100%;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+🌌 ABC Fantasy Training Institute 🌌
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Courses</a>
+<a href="#">Register</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+
+<h2>✨ Student Registration ✨</h2>
+
+<form>
+
+<label>Full Name</label>
+<input type="text">
+
+<label>Email</label>
+<input type="email">
+
+<label>Mobile Number</label>
+<input type="text">
+
+<label>Gender</label>
+<div class="gender">
+<input type="radio" name="g"> Male
+<input type="radio" name="g"> Female
+</div>
+
+<label>Department</label>
+<input type="text">
+
+<label>Course</label>
+<select>
+<option>Select Course</option>
+<option>Web Development</option>
+<option>Artificial Intelligence</option>
+<option>Python</option>
+<option>Java</option>
+</select>
+
+<label>Skills</label>
+<div class="skills">
+<input type="checkbox"> HTML
+<input type="checkbox"> CSS
+<input type="checkbox"> JavaScript
+<input type="checkbox"> Python
+</div>
+
+<label>Date of Birth</label>
+<input type="date">
+
+<label>Address</label>
+<textarea rows="4"></textarea>
+
+<div class="buttons">
+<button class="submit">Submit</button>
+<button type="reset" class="reset">Reset</button>
+</div>
+
+</form>
+
+</div>
+
+<h2 style="text-align:center;margin-top:30px;">
+Registered Students
+</h2>
+
+<table>
+<tr>
+<th>Name</th>
+<th>Course</th>
+<th>Department</th>
+</tr>
+
+<tr>
+<td>Arun</td>
+<td>Web Development</td>
+<td>CSE</td>
+</tr>
+
+<tr>
+<td>Priya</td>
+<td>Artificial Intelligence</td>
+<td>IT</td>
+</tr>
+
+</table>
+
+</div>
+
+<footer>
+
+</footer>
+
+</body>
+</html>
